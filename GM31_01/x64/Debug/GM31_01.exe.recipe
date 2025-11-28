@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>E:\GM31\jj'\x64\Debug\GM31_01.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>E:\GM31\jj'\shader\disneyPBRPS.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>E:\GM31\jj'\shader\disneyPBRVS.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>E:\GM31\jj'\shader\unlitTexturePS.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>E:\GM31\jj'\shader\unlitTextureVS.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
